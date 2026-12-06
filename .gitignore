@@ -1,0 +1,21 @@
+# Java and Maven
+**/target/
+*.class
+
+# Node.js
+**/node_modules/
+**/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs
+*.log
